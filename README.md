@@ -11,7 +11,9 @@ it. The application source stays in a private repository.
 > **not yet validated**: moisture is uncalibrated and pH is treated as
 > unreliable.
 
-<!-- PHOTO: probes in the lawn or the opened controller enclosure -->
+<img src="images/controller-enclosure.webp" width="640" alt="Controller enclosure: 12 V supply, ESP32-S3 RS485 board, fuses and wiring">
+
+<sub>Controller enclosure I built and wired: 12 V supply, ESP32-S3 RS485 board, fused distribution.</sub>
 
 ## 1. Problem
 
@@ -33,7 +35,7 @@ Both probes share one RS485 / Modbus RTU bus (A/B pair plus separate
 supply conductors). Termination, cable route and enclosure sealing are
 listed as checks, not assumptions.
 
-<!-- DIAGRAM: wiring overview (12 V, RS485 bus, controller, probes) -->
+<img src="images/probe-depth.png" width="560" alt="Probe installation depth">
 
 ## 3. System architecture
 
@@ -100,4 +102,7 @@ Field, from 24 November 2026:
 ## 8. Demo and photographs
 
 - [Public live view and project page](https://gordangrgic.com/projects/grgagrow/)
-- <!-- PHOTOS: add 2–4 photos from Gordan -->
+
+<img src="images/probe-in-lawn.webp" width="420" alt="RS485 soil probe being installed in the lawn"> <img src="images/public-live.jpg" width="420" alt="Public live view of grgaGrow readings">
+
+<sub>A probe going into the lawn · the public live view</sub>
