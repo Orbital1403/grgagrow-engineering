@@ -11,9 +11,9 @@ it. The application source stays in a private repository.
 > **not yet validated**: moisture is uncalibrated and pH is treated as
 > unreliable.
 
-<img src="images/controller-enclosure.webp" width="640" alt="Controller enclosure: 12 V supply, ESP32-S3 RS485 board, fuses and wiring">
+<img src="images/controller-enclosure.webp" width="860" alt="Controller enclosure: 12 V supply, ESP32-S3 RS485 board, pressure vent and SHT31 sensor">
 
-<sub>Controller enclosure I built and wired: 12 V supply, ESP32-S3 RS485 board, fused distribution.</sub>
+<sub>Controller enclosure I built and wired: 12 V supply and distribution, pressure-equalization vent, SHT31 next to the ESP32-S3.</sub>
 
 ## 1. Problem
 
